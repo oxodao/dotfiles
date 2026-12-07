@@ -75,6 +75,7 @@ These are my default preferences for AI-assisted coding. They apply across proje
 * Favor self-explanatory code over redundant comments.
 * Document non-obvious behavior, constraints and implementation decisions.
 * Keep comments accurate when changing the code they describe.
+* Never ever do conditions (if) / loop (for, while) on a single line / without brackets
 
 ## Project-specific guidance
 
