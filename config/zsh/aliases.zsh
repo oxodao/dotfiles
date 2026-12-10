@@ -7,7 +7,7 @@ alias 'cd..'='cd ..'
 alias ':e'='nvim'
 alias ':q'='exit'
 alias 'svim'='sudo nvim'
-alias 'hq'="harlequin"
+alias 'oc'="opencode"
 
 alias 'w'='nvim -c VimwikiIndex'
 
